@@ -11,7 +11,9 @@ glue = "com.testing.test_maven_project.stepdefinitions",
 
 plugin = {
         "pretty",
-        "html:target/cucumber-report.html"
+        "html:target/cucumber-report.html",
+        "json:target/cucumber.json",
+        "junit:target/cucumber.xml"
 }
 )
 
